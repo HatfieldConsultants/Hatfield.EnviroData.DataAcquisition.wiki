@@ -12,7 +12,7 @@ Welcome to the Hatfield.DataImport wiki!
 
 ***
 ## Design
-
+![class_diagram](https://cloud.githubusercontent.com/assets/1468307/7459431/c79023ce-f250-11e4-8e7e-d63476d919b0.png)
 
 ### Detail of interfaces
 
