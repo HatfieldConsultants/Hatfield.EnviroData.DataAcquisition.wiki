@@ -14,6 +14,7 @@ Only child issues should reference their parents (and not the other way around).
 Format new issues as follows.
 
 >Parent: #ParentIssueNumber
+
 >Deadline: January 1, 2015 (Optional)
 
 ## Closing Issues
