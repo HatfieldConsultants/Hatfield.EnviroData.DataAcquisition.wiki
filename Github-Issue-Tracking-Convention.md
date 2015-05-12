@@ -9,7 +9,13 @@ Always include the issue number along with the commit message:
 
 Only child issues should reference their parents (and not the other way around). The only exception is when manually [closing issues](#closing-issues).
 
-## Creating New Issues
+## Creating New Parent Issues
+
+Every parent issue should be tagged as a "requirement".
+
+## Creating New Child Issues
+
+Every child issue should have a parent and should be tagged as a "feature".
 
 Format new issues as follows.
 
