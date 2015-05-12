@@ -11,11 +11,11 @@ Only child issues should reference their parents (and not the other way around).
 
 ## Creating New Parent Issues
 
-Every parent issue should be tagged as a "requirement".
+Every parent issue should be labelled with "requirement".
 
 ## Creating New Child Issues
 
-Every child issue should have a parent and should be tagged as a "feature".
+Every child issue should have a parent and should be labelled with "feature".
 
 Format new issues as follows.
 
