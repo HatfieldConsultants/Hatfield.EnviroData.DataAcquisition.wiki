@@ -1,13 +1,20 @@
+#Git
+
 ## Committing
 
 Always include the issue number along with the commit message:
 >Implement FooBar #23
+
+# Issues
+
+Only child issues should reference their parents (and not the other way around). The only exception is when manually closing issues (see "Closing Issues" below).
 
 ## Creating New Issues
 
 Format new issues as follows.
 
 >Parent: #ParentIssueNumber
+>Deadline: January 1, 2015 (Optional)
 
 ## Closing Issues
 
