@@ -7,7 +7,7 @@ Always include the issue number along with the commit message:
 
 # Issues
 
-Only child issues should reference their parents (and not the other way around). The only exception is when manually closing issues (see "Closing Issues" below).
+Only child issues should reference their parents (and not the other way around). The only exception is when manually [closing issues](#closing-issues).
 
 ## Creating New Issues
 
